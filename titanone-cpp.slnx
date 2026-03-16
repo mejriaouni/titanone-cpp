@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="titanone-cpp/titanone-cpp.vcxproj" Id="81ea7eda-5456-45c5-a018-46ead4e6e5cf" />
+</Solution>
